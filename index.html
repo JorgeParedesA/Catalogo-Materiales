@@ -811,7 +811,8 @@ function cardHTML(m, idx, delay) {
       </div>
       <div class="card-meta">
         ${m.unidad?`<span class="meta-chip">📐 ${esc(m.unidad)}</span>`:''}
-        ${m.categoria?`<span class="meta-chip">🏷 ${esc(m.categoria)}</span>`:''}
+        ${m.ubicacion_bio?`<span class="meta-chip" title="Ubicación en Bioenergy">📍 Bio: ${esc(m.ubicacion_bio)}</span>`:''}
+        ${m.ubicacion_agr?`<span class="meta-chip" title="Ubicación en Agrícola de los Llanos">📍 Agr: ${esc(m.ubicacion_agr)}</span>`:''}
       </div>
     </div>
   </div>`;
